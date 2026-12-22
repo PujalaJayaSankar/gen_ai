@@ -1,0 +1,51 @@
+PASS GET /health 200
+PASS health database connected
+PASS health reports cache state
+PASS docs page 200
+PASS frontend page 200
+PASS no token -> 401
+PASS rider request-otp + verify-otp
+PASS access + refresh tokens returned
+PASS POST /auth/refresh 200
+PASS GET /categories 200 with 4 seeded categories
+PASS GET /fare/estimate 200
+PASS POST /fare/split 200
+PASS POST /bookings 201
+PASS booking assigned to a driver
+PASS GET /bookings/{id} 200
+PASS GET /bookings 200
+PASS assigned driver login
+PASS GET /driver/me 200
+PASS GET /driver/available 200
+PASS POST /driver/status 200
+PASS POST /driver/location 200
+PASS GET /driver/trips/{id} 200
+PASS GET /driver/trips lists assigned booking
+PASS POST /driver/trips/{id}/accept -> accepted
+PASS POST /driver/trips/{id}/en-route -> en_route
+PASS POST /tracking/location 200
+PASS GET /bookings/{id}/tracking 200
+PASS GET /tracking/{booking_id} 200
+PASS POST /driver/trips/{id}/complete -> completed
+PASS GET /driver/earnings 200
+PASS POST /bookings/{id}/rate-driver 200
+PASS GET /driver/ratings 200
+PASS POST /bookings/{id}/report-issue 200
+PASS second booking created
+PASS POST /bookings/{id}/reschedule 200
+PASS POST /bookings/{id}/cancel 200
+PASS GET /payments/{booking} -> 404 when no payment
+PASS POST /payments/create-order without keys fails cleanly (400)
+PASS POST /payments/webhook rejects bad signature (400)
+PASS admin login
+PASS GET /admin/dashboard 200
+PASS GET /admin/users 200
+PASS GET /admin/bookings 200
+PASS GET /admin/categories 200
+PASS POST /admin/rates 200
+PASS rider blocked from /admin (403)
+PASS rider blocked from /driver/me (403)
+PASS POST /auth/logout 200
+
+TOTAL: 48 passed, 0 failed
+SMOKE_EXIT:0

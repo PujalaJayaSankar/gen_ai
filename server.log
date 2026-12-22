@@ -1,0 +1,199 @@
+INFO:     Started server process [17344]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Valkey connection error: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+INFO:     127.0.0.1:58842 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/categories HTTP/1.1" 401 Unauthorized
+[OTP] Phone: +910000000201, OTP: 651634, Expires: 2026-12-21 09:57:52.242887
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/refresh HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/fare/estimate?item_category_id=cat-furniture&pickup_lat=28.6139&pickup_lon=77.2090&drop_lat=28.7041&drop_lon=77.1025 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/fare/split HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58847 - "GET /api/v1/bookings/f96f4836-0dd5-4add-a787-0b600617d486 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/bookings HTTP/1.1" 200 OK
+[OTP] Phone: +910000000102, OTP: 121692, Expires: 2026-12-21 09:58:09.405613
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/available HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/driver/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/driver/location HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/trips/f96f4836-0dd5-4add-a787-0b600617d486 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/driver/trips/f96f4836-0dd5-4add-a787-0b600617d486/accept HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/driver/trips/f96f4836-0dd5-4add-a787-0b600617d486/en-route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/tracking/location HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/bookings/f96f4836-0dd5-4add-a787-0b600617d486/tracking HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/tracking/f96f4836-0dd5-4add-a787-0b600617d486 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/driver/trips/f96f4836-0dd5-4add-a787-0b600617d486/complete HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings/f96f4836-0dd5-4add-a787-0b600617d486/rate-driver HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings/f96f4836-0dd5-4add-a787-0b600617d486/report-issue HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings/1f8dfcf5-9b7d-4f61-abb8-a70dd89ba370/reschedule HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "POST /api/v1/bookings/1f8dfcf5-9b7d-4f61-abb8-a70dd89ba370/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58847 - "GET /api/v1/payments/f96f4836-0dd5-4add-a787-0b600617d486 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58847 - "POST /api/v1/payments/create-order?booking_id=f96f4836-0dd5-4add-a787-0b600617d486 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:58847 - "POST /api/v1/payments/webhook HTTP/1.1" 400 Bad Request
+[OTP] Phone: +910000000001, OTP: 813134, Expires: 2026-12-21 09:58:57.583438
+INFO:     127.0.0.1:58847 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/admin/bookings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/admin/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "POST /api/v1/admin/rates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/admin/dashboard HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54694 - "GET /api/v1/driver/me HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54694 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+[OTP] Phone: +910000000201, OTP: 862737, Expires: 2026-12-21 10:00:38.790021
+INFO:     127.0.0.1:50061 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53070 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53071) - "WebSocket /ws/tracking/1f8dfcf5-9b7d-4f61-abb8-a70dd89ba370" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('127.0.0.1', 53074) - "WebSocket /ws/tracking/1f8dfcf5-9b7d-4f61-abb8-a70dd89ba370?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YTJiZGEwOS03NTJkLTRhMWYtODNjZS0zNjVhMjVhYTg5MDciLCJyb2xlIjoicmlkZXIiLCJ0eXBlIjoiYWNjZXNzIiwianRpIjoiNjhkYWU5M2YtNmVkZC00MDdlLTllZTgtMGM5ZTViYThhMmIyIiwiZXhwIjoxNzk3ODQ4NzcwLCJpYXQiOjE3OTc4NDY5NzB9.bV14UUJKywq-eyDZRnrFK-hk6Hourf3l8m0yNgfi8ZM" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:57882 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51028 - "GET /assets/index-B7n6xkdW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57882 - "GET /assets/index-CP2Ac1xD.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57882 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55622 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63041 - "GET /assets/index-B7n6xkdW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "GET /assets/index-CP2Ac1xD.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+[OTP] Phone: +910000000201, OTP: 940220, Expires: 2026-12-21 10:03:14.060810
+INFO:     127.0.0.1:52170 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53076 - "POST /api/v1/auth/verify-otp HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60011 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60011 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60011 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55782 - "GET /api/v1/bookings?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54277 - "GET /api/v1/fare/estimate?item_category_id=cat-appliance&pickup_location_lat=28.6139&pickup_location_lon=77.2090&drop_off_location_lat=28.7041&drop_off_location_lon=77.1025 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:54277 - "POST /api/v1/bookings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54277 - "GET /api/v1/bookings/dbaa50ad-0400-4188-9db6-b369c90135f4/tracking HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54277 - "GET /api/v1/bookings?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54277 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+[OTP] Phone: +910000000101, OTP: 951289, Expires: 2026-12-21 10:06:48.752758
+INFO:     127.0.0.1:59958 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57304 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54751 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63004 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "POST /api/v1/driver/location HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64933 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50418 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59834 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54817 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65048 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62432 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64027 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64027 - "POST /api/v1/driver/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59484 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64027 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51143 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53330 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53330 - "POST /api/v1/driver/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53330 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55392 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50344 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54351 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54789 - "POST /api/v1/driver/location HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54789 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60738 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50586 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64294 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56855 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+[OTP] Phone: +910000000001, OTP: 963755, Expires: 2026-12-21 10:10:44.941298
+INFO:     127.0.0.1:56855 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62648 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62648 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52942 - "GET /api/v1/admin/bookings?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62648 - "GET /api/v1/admin/users?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51534 - "GET /api/v1/admin/bookings?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54389 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "GET /api/v1/admin/bookings?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64503 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58194 - "GET /api/v1/admin/users?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57009 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+[OTP] Phone: +910000000001, OTP: 292629, Expires: 2026-12-21 10:28:10.979645
+INFO:     127.0.0.1:55757 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59177 - "POST /api/v1/auth/verify-otp HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63795 - "POST /api/v1/auth/request-otp HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:52984 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52984 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52204 - "GET /api/v1/admin/users?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54131 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49300 - "GET /api/v1/admin/bookings?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53807 - "GET /api/v1/admin/bookings?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63398 - "GET /api/v1/admin/bookings?status_filter=en_route&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/admin/bookings?status_filter=en_route&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/admin/bookings?status_filter=en_route&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/admin/bookings?status_filter=accepted&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59250 - "GET /api/v1/admin/bookings?status_filter=accepted&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59250 - "GET /api/v1/admin/users?page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54369 - "GET /api/v1/admin/users?role=driver&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60625 - "GET /api/v1/admin/users?role=rider&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60625 - "GET /api/v1/admin/users?role=dept_admin&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53628 - "GET /api/v1/admin/users?role=admin&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64971 - "GET /api/v1/admin/users?role=admin&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53628 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64631 - "GET /api/v1/admin/bookings?status_filter=accepted&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53628 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53628 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "POST /api/v1/admin/rates HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/v1/admin/bookings?status_filter=accepted&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54073 - "GET /api/v1/admin/users?role=admin&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61297 - "GET /api/v1/admin/bookings?status_filter=accepted&page=1&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58848 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57688 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57060 - "POST /api/v1/auth/request-otp HTTP/1.1" 429 Too Many Requests
+[OTP] Phone: +910000000202, OTP: 101347, Expires: 2026-12-21 10:34:34.407870
+INFO:     127.0.0.1:58854 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53422 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53422 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53618 - "GET /api/v1/bookings?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53422 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53422 - "GET /api/v1/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53540 - "GET /api/v1/fare/estimate?item_category_id=cat-furniture&pickup_location_lat=28.6139&pickup_location_lon=77.2090&drop_off_location_lat=28.7041&drop_off_location_lon=77.1025 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53540 - "GET /api/v1/bookings?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53540 - "GET /api/v1/bookings?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55938 - "POST /api/v1/bookings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:55938 - "GET /api/v1/bookings/3734fdc1-397c-418a-ac3f-92a1b3d9c648/tracking HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52331 - "GET /assets/index-B7n6xkdW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63409 - "GET /assets/index-CP2Ac1xD.js HTTP/1.1" 304 Not Modified
+[OTP] Phone: +910000000101, OTP: 932024, Expires: 2026-12-21 10:37:23.350505
+INFO:     127.0.0.1:63409 - "POST /api/v1/auth/request-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52708 - "POST /api/v1/auth/verify-otp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52708 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60260 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59043 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57560 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60762 - "POST /api/v1/driver/location HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62008 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60762 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61555 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59544 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49769 - "GET /api/v1/driver/ratings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57536 - "GET /api/v1/driver/trips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55888 - "GET /api/v1/driver/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50060 - "GET /api/v1/driver/earnings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50060 - "POST /api/v1/auth/logout HTTP/1.1" 200 OK
